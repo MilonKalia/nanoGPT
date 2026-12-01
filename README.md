@@ -64,4 +64,4 @@ To be added.
 - Al-Rfou, R. et al. (2019). Character-Level Language Modeling with Deeper Self-Attention. AAAI.
 - Dong, J. et al. (2024). Flex Attention: A Programming Model for Generating Optimized Attention Kernels.
 
-nanoGPT is MIT-licensed (see LICENSE). Code in this fork was written with AI assistance (Claude).
+nanoGPT is MIT-licensed (see LICENSE).
